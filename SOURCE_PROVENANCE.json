@@ -1,0 +1,38 @@
+{
+  "src/frameworks.py": {
+    "source": "project-005-证据可靠性/releases/oeg-net-repro-local-20261121/src/frameworks.py",
+    "sha256": "7f509ad9175cd65eac511ee5f6d27c9ffe738a40235042a12d51b80592ad7884"
+  },
+  "src/frameworks_v2.py": {
+    "source": "project-005-证据可靠性/releases/oeg-net-repro-local-20261121/src/frameworks_v2.py",
+    "sha256": "fb51752fcd8794003b868e01b3c5dd073ff930e976aaa58d966c69885acab2ff"
+  },
+  "src/hybrid_v3.py": {
+    "source": "project-005-证据可靠性/releases/oeg-net-repro-local-20261121/src/hybrid_v3.py",
+    "sha256": "8d94a1eedcd8025e35fb174a8aed87dc2eaad1a9bf9be6004c0697dec20268ae"
+  },
+  "src/hybrid_v3_ablations.py": {
+    "source": "project-005-证据可靠性/releases/oeg-net-repro-local-20261121/src/hybrid_v3_ablations.py",
+    "sha256": "a0ecf5130f5d1e0c90ee1f74bdf24376552a922e939b0293e08b44695863fcc7"
+  },
+  "src/hybrid_v3_memory.py": {
+    "source": "project-005-证据可靠性/releases/oeg-net-repro-local-20261121/src/hybrid_v3_memory.py",
+    "sha256": "de0c1d05ae0405ccebc495780572279fa74e4a69ba676182992131fa9bf2f98a"
+  },
+  "src/hybrid_v3_next.py": {
+    "source": "project-005-证据可靠性/releases/oeg-net-repro-local-20261121/src/hybrid_v3_next.py",
+    "sha256": "536044dd9c84909fb62555baf49ea9648f12bdf393ca5f47ac75f05ec7d1706a"
+  },
+  "scripts/run_hybrid_v3_joint_ablation.py": {
+    "source": "project-005-证据可靠性/releases/oeg-net-repro-local-20261121/scripts/run_hybrid_v3_joint_ablation.py",
+    "sha256": "37406690e210dd0040acc02a48eef92da23e249a305e3524e66a858fd9907ce6"
+  },
+  "scripts/run_framework_v2.py": {
+    "source": "project-005-证据可靠性/releases/oeg-net-repro-local-20261121/scripts/run_framework_v2.py",
+    "sha256": "a9594897d02ab5544cb0f13d890069fc70fd4f3931b7c51d7a675ea5f956f452"
+  },
+  "smoke_synthetic.py": {
+    "source": "project-005-证据可靠性/releases/oeg-net-repro-local-20261121/smoke_synthetic.py",
+    "sha256": "7204d1cfc1823081738304e91d97296947788aae40a739a13c46fa6d5d717229"
+  }
+}

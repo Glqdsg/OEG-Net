@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.DS_Store
+data/
+output*/
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.pt
+*.pth
+.env*
